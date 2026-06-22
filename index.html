@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>长了么 - 支持与反馈</title>
+  <meta name="description" content="长了么 App 的支持、反馈与隐私说明页面。">
+  <style>
+    :root {
+      --brand: #093c5d;
+      --brand-soft: #e9f1f6;
+      --text: #1f2933;
+      --subtext: #5b6875;
+      --line: #dde6ec;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --shadow: rgba(9, 60, 93, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #f4f6f9 0%, #f8fafc 100%);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 64px;
+    }
+
+    .hero {
+      background: radial-gradient(circle at top right, rgba(9, 60, 93, 0.12), transparent 34%),
+        linear-gradient(180deg, #ffffff 0%, #f7fafc 100%);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: 0 16px 48px var(--shadow);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 16px 0 12px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.2;
+      color: var(--brand);
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--subtext);
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      color: var(--brand);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--subtext);
+      font-size: 15px;
+    }
+
+    .feature strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--brand);
+      font-size: 16px;
+    }
+
+    .feature span {
+      color: var(--subtext);
+      font-size: 14px;
+    }
+
+    .section {
+      margin-top: 18px;
+    }
+
+    .mail {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 14px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      border: 1px solid var(--line);
+      color: var(--brand);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .footer {
+      margin-top: 22px;
+      text-align: center;
+      color: var(--subtext);
+      font-size: 14px;
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        width: min(100% - 24px, 920px);
+        padding-top: 20px;
+      }
+
+      .hero,
+      .card {
+        padding: 20px;
+        border-radius: 20px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <span class="badge">长了么 · 支持首页</span>
+      <h1>更安心地记录头发生长变化</h1>
+      <p>
+        “长了么”是一款轻量、本地优先的记录工具，帮助你用更清晰的方式持续观察头发生长变化。
+        无论是日常记录、滑动对比，还是多个角度的长期追踪，这里都为你提供一个简洁稳定的入口。
+      </p>
+      <div class="grid">
+        <div class="card feature">
+          <strong>本地存储，隐私无忧</strong>
+          <span>照片和记录主要保存在设备本地，不自动公开上传，减少隐私顾虑。</span>
+        </div>
+        <div class="card feature">
+          <strong>滑动对比，一目了然</strong>
+          <span>通过时间滑动和前后对比，更直观看到不同阶段的变化。</span>
+        </div>
+        <div class="card feature">
+          <strong>多个角度，面面俱到</strong>
+          <span>支持多个观察角度持续记录，让追踪更完整，变化更清楚。</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="section card">
+      <h2>支持与反馈</h2>
+      <p>
+        如果你在使用过程中遇到问题、想反馈建议，或者希望提出新的功能想法，欢迎直接通过邮件联系我。
+      </p>
+      <a class="mail" href="mailto:leege100@gmail.com">leege100@gmail.com</a>
+      <p style="margin-top:12px;">
+        一般会在 24 至 48 小时内回复。
+      </p>
+    </section>
+
+    <section class="section card">
+      <h2>隐私与说明</h2>
+      <p>
+        我们重视你的记录隐私。你可以在完整的法律页面中查看《隐私政策与使用说明》，了解数据存储方式、权限用途、匿名统计说明以及联系方式。
+      </p>
+      <a class="link-btn" href="https://leege100.github.io/zhangleme-support/legal.html">查看完整隐私政策与使用说明</a>
+    </section>
+
+    <div class="footer">
+      <div>长了么 · 记录变化，也守住隐私</div>
+      <div>建议将本文件部署为 GitHub Pages 首页使用。</div>
+    </div>
+  </main>
+</body>
+</html>
