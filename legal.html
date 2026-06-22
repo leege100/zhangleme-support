@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>长了么 - 隐私政策与使用说明</title>
+  <meta name="description" content="长了么 App 的中文隐私政策与使用说明。">
+  <style>
+    :root {
+      --brand: #093c5d;
+      --brand-soft: #e9f1f6;
+      --text: #1f2933;
+      --subtext: #5b6875;
+      --line: #dde6ec;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --success: #2f6f5f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #f4f6f9 0%, #f8fafc 100%);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 64px;
+    }
+
+    .hero {
+      background: radial-gradient(circle at top right, rgba(9, 60, 93, 0.12), transparent 34%),
+        linear-gradient(180deg, #ffffff 0%, #f7fafc 100%);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: 0 16px 48px rgba(9, 60, 93, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 16px 0 10px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.2;
+      color: var(--brand);
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--subtext);
+      font-size: 16px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 16px;
+    }
+
+    .hero-card strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--brand);
+      font-size: 16px;
+    }
+
+    .hero-card span {
+      color: var(--subtext);
+      font-size: 14px;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 24px;
+    }
+
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--line);
+      color: var(--brand);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .section {
+      margin-top: 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      color: var(--brand);
+    }
+
+    .section h3 {
+      margin: 22px 0 10px;
+      font-size: 17px;
+      color: var(--text);
+    }
+
+    .section p {
+      margin: 10px 0 0;
+      color: var(--subtext);
+      font-size: 15px;
+    }
+
+    .section ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      color: var(--subtext);
+    }
+
+    .section li + li {
+      margin-top: 8px;
+    }
+
+    .notice {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: #f8fbfd;
+      border: 1px solid #dbe8ef;
+      color: var(--text);
+    }
+
+    .notice strong {
+      color: var(--brand);
+    }
+
+    .footer {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--subtext);
+      font-size: 14px;
+    }
+
+    .contact {
+      display: inline-block;
+      margin-top: 6px;
+      font-weight: 700;
+    }
+
+    .ok {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        width: min(100% - 24px, 920px);
+        padding-top: 20px;
+      }
+
+      .hero,
+      .section {
+        padding: 20px;
+        border-radius: 20px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <span class="badge">长了么 · 条款与隐私说明</span>
+      <h1>隐私政策与使用说明</h1>
+      <p>
+        欢迎使用“长了么”。这是一款用于记录和观察头发生长变化的轻量 App。
+        我们尽量用简单、透明、易理解的方式说明你的数据如何被处理，以及你在使用本产品时需要了解的规则。
+      </p>
+      <div class="hero-grid">
+        <div class="hero-card">
+          <strong>本地存储，隐私无忧</strong>
+          <span>照片与记录主要保存在你的设备本地，便于你安心管理个人隐私内容。</span>
+        </div>
+        <div class="hero-card">
+          <strong>滑动对比，一目了然</strong>
+          <span>通过时间滑动和前后对比，更直观看到阶段性变化。</span>
+        </div>
+        <div class="hero-card">
+          <strong>多个角度，面面俱到</strong>
+          <span>支持多个观察角度进行持续记录，让变化追踪更完整。</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="nav">
+      <a href="#privacy">隐私政策</a>
+      <a href="#terms">使用说明</a>
+      <a href="#permissions">权限说明</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+
+    <section id="privacy" class="section">
+      <h2>隐私政策</h2>
+      <p>
+        最后更新日期：2026 年 6 月 12 日
+      </p>
+
+      <h3>1. 我们收集哪些信息</h3>
+      <p>
+        “长了么”主要处理你主动提供的内容，用于完成记录与对比功能，包括：
+      </p>
+      <ul>
+        <li>你拍摄或手动选择的照片；</li>
+        <li>你为照片选择的角度、日期、创建时间等记录信息；</li>
+        <li>你在 App 内设置的偏好信息，例如开始记录日期、已选角度、首页默认展示角度等。</li>
+      </ul>
+
+      <h3>2. 这些信息存放在哪里</h3>
+      <p>
+        你的照片和大部分记录内容默认保存在设备本地的应用目录中，而不是自动上传到云端或公开服务器。
+        这意味着你的生发记录主要由你自己控制。
+      </p>
+
+      <div class="notice">
+        <strong>重点说明：</strong>
+        本产品的核心记录数据以本地存储为主，目的是减少敏感图片外传带来的隐私风险。
+      </div>
+
+      <h3>3. 匿名使用统计说明</h3>
+      <p>
+        为了改进产品体验，App 可能会发送少量匿名化的使用统计信息，例如页面访问、按钮点击、导航路径和时间戳等。
+        这些信息主要用于了解功能使用情况和排查产品问题。
+      </p>
+      <ul>
+        <li>这类统计信息不以你的照片内容为目的；</li>
+        <li>不会主动上传你拍摄的记录图片本身；</li>
+        <li>统计信息可能包含应用生成的匿名标识符，用于区分不同安装实例。</li>
+      </ul>
+
+      <h3>4. 我们如何使用这些信息</h3>
+      <p>我们仅在实现产品功能和改善使用体验的范围内使用相关信息，包括但不限于：</p>
+      <ul>
+        <li>保存你的本地记录；</li>
+        <li>展示不同日期和不同角度的照片；</li>
+        <li>支持滑动对比、历史查看和图片预览；</li>
+        <li>记住你的部分设置与使用偏好；</li>
+        <li>基于匿名统计优化功能和界面体验。</li>
+      </ul>
+
+      <h3 id="permissions">5. 权限说明</h3>
+      <p>为了提供核心功能，App 可能会请求以下系统权限：</p>
+      <ul>
+        <li><strong>相机权限：</strong>用于拍摄记录照片；</li>
+        <li><strong>相册或文件访问权限：</strong>用于从本地相册选择图片；</li>
+        <li><strong>应用存储访问：</strong>用于在应用目录中保存记录图片和相关信息。</li>
+      </ul>
+      <p>
+        你可以拒绝相关权限，但部分功能可能因此无法正常使用。
+      </p>
+
+      <h3>6. 数据删除与控制</h3>
+      <p>
+        你可以在 App 内删除已有记录。删除操作通常会同时移除对应的本地记录信息以及应用目录中的相关图片文件。
+        你也可以通过卸载 App 的方式移除该 App 在设备本地保存的内容，但不同系统环境下的实际表现可能略有差异。
+      </p>
+
+      <h3>7. 未成年人说明</h3>
+      <p>
+        如你为未成年人，请在监护人指导下阅读并使用本产品。若监护人认为相关信息处理存在疑问，可通过下方联系方式与我们联系。
+      </p>
+
+      <h3>8. 政策更新</h3>
+      <p>
+        当产品功能、数据处理方式或法律要求发生变化时，我们可能更新本页面内容。更新后的版本发布后即生效。
+      </p>
+    </section>
+
+    <section id="terms" class="section">
+      <h2>使用说明</h2>
+
+      <h3>1. 产品定位</h3>
+      <p>
+        “长了么”是一个用于记录头发生长变化的本地工具，帮助用户通过照片、日期和角度管理，持续观察变化趋势。
+      </p>
+
+      <h3>2. 你可以如何使用本产品</h3>
+      <ul>
+        <li>拍摄或导入照片进行记录；</li>
+        <li>为照片选择对应日期与角度；</li>
+        <li>查看最近记录和历史记录；</li>
+        <li>使用滑动对比功能观察变化过程；</li>
+        <li>在多个部位角度下持续跟踪记录。</li>
+      </ul>
+
+      <h3>3. 你的责任</h3>
+      <p>使用本产品时，你应确保：</p>
+      <ul>
+        <li>你上传、拍摄或保存的内容系你本人合法持有或有权使用；</li>
+        <li>你不会利用本产品保存、传播违法、侵权或明显不当的内容；</li>
+        <li>你理解并自行承担因设备丢失、系统异常、误删等造成的数据风险。</li>
+      </ul>
+
+      <h3>4. 免责声明</h3>
+      <p>
+        本产品用于个人记录与观察，不构成医疗建议、诊断意见或治疗方案。
+        如果你对脱发、生发、用药或治疗存在疑问，请咨询专业医生或合格医疗机构。
+      </p>
+
+      <h3>5. 服务可用性</h3>
+      <p>
+        我们会尽力保持产品稳定，但不保证产品在所有设备、系统版本和网络环境下均完全无误运行。
+        对于因设备限制、第三方系统策略、权限设置或不可抗力造成的功能中断，我们会尽量修复，但不作绝对保证。
+      </p>
+
+      <h3>6. 知识产权</h3>
+      <p>
+        除用户自行生成或导入的内容外，本产品的界面设计、文案、图标、交互与程序实现等相关权利，归开发者或相关权利人所有。
+      </p>
+
+      <h3>7. 条款更新</h3>
+      <p>
+        我们可根据产品发展情况对本说明进行更新。继续使用产品即视为你已阅读并同意最新版本的相关内容。
+      </p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>联系我们</h2>
+      <p>
+        如果你对本页面内容、隐私处理方式、数据删除、反馈建议或 GitHub 上展示的说明存在疑问，欢迎通过邮箱与我联系。
+      </p>
+      <p class="ok">联系邮箱</p>
+      <p>
+        <a class="contact" href="mailto:leege100@gmail.com">leege100@gmail.com</a>
+      </p>
+    </section>
+
+    <div class="footer">
+      <div>© 2026 长了么</div>
+    </div>
+  </main>
+</body>
+</html>
